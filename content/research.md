@@ -65,6 +65,7 @@ Revisions requested from *Econometrica*
 
 Intermediaries in Decentralized Markets: Evidence from Used-Car Transactions  
 (with Fei Li, Can Tian, Yiyi Zhou)  
+Revisions requested from the *Journal of Political Economy*  
 [NBER Working Paper \#34136](https://www.nber.org/papers/w34136)
 
 <br>

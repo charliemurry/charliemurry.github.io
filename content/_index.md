@@ -54,6 +54,7 @@ Conditionally Accepted at *AEJ: Micro*
 
 [**Intermediaries in Decentralized Markets: Evidence from Used-Car Transactions**](/working_papers/w34136.pdf) (8/2025)  
 (with Fei Li, Can Tian, Yiyi Zhou)  
+Revisions requested from the *Journal of Political Economy*  
 [NBER Working Paper \#34136](https://www.nber.org/papers/w34136)
 
 <details>
