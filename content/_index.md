@@ -16,6 +16,21 @@ My main fields of research are empirical industrial organization and antitrust e
 
 ## Current and Recent Research
 
+[**The Economics of Vertical Non-price Restraints: The Research Legacy of Continental T.V. v. GTE Sylvania**](https://chrisconlon.github.io/site/sylvania.pdf) (September 2026)  
+(with Christopher T. Conlon and Julie Holland Mortimer)  
+<details>
+<summary>Summary</summary>
+
+- We review the empirical literature on the vertical non-price restraints that *Continental T.V. v. GTE Sylvania* placed under the rule of reason. We organize the literature with a framework that represents vertical externalities as diversion ratios and margins, and sorts the classic theories into mechanisms that correct channel externalities and those that create or protect market power.
+- The effects of these restraints depend on offsetting economic forces that economists now have the tools to measure. Two gaps remain: few papers test the Court's claim that suppressing intrabrand competition strengthens interbrand competition, and exclusive territories, the restraint at issue in *Sylvania*, have received little direct attention.
+
+</details>
+
+<br>
+
+---
+
+
 [**Optimal Estimation of Discrete Choice Demand Models with Consumer and Product Data**](http://joris.pinkse.org/publication/grumps/grumps.pdf) (January 2024)
 (with Paul Grieco, Joris Pinkse, Stephan Sagl)  
 Revisions requested from *Econometrica*  
