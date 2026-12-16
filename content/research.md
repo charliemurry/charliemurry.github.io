@@ -72,6 +72,9 @@ Revisions requested from the *Journal of Political Economy*
 
 #### Drafts and Ongoing Projects
 
+[The Economics of Vertical Non-price Restraints: The Research Legacy of Continental T.V. v. GTE Sylvania](https://chrisconlon.github.io/site/sylvania.pdf) (September 2026)  
+(with Christopher T. Conlon and Julie Holland Mortimer)  
+
 Designing Procurement for K-12 Broadband Internet in the Presence of Cost Complementarities
 (with Gaurab Aryal, Pallavi Pal, and Arnab Palit)  
 
